@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 0;
+   background-color: rgb(173, 85, 85) !important;
+   text-align: center;
+}
+
+.Tituloprincipal{
+text-align: center;
+padding: 10px;
+color: white;
+font-family: 'Times New Roman', Times, serif;
+font-size: 30px;
+text-shadow: 0px 0px 20px rgb(0, 0, 0);
+}
+.auto{
+    width: 500px;
+    
+    background: linear-gradient(transparent,#000A);
+    text-align: center;
+    margin: auto;
+    padding: 10px;
+    margin-left:31%;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    box-shadow: 0 0 40px #0007;
+    border-bottom: 6px solid rgb(103, 51, 51);
+    border-radius: 4px;
+    box-sizing:border-box;
+}
+.img{
+    padding-top: 20px;
+    border-radius: 10px;
+    height: 150px;
+    filter: drop-shadow(0px 0px 5px #0007);
+    
+}
+.titulo{
+    text-shadow: 0px 0px 3px rgb(0, 0, 0);
+padding: 20px;
+font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    
+}
+
+.span{
+    text-shadow: 0px 0px 3px rgb(0, 0, 0);
+    font-weight: bold;
+    
+}
+
+.titulo3{
+ text-shadow: 0px 0px 3px rgb(0, 0, 0);
+    font-weight: bold;
+    padding-top: 40px;
+    padding-left: 70%;
+    font-size: 14px;
+}
