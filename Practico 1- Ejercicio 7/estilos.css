@@ -1,0 +1,32 @@
+body{
+
+margin: 0  ;
+padding: 0;
+
+    background: linear-gradient(-45deg, #23d70b, #12078c8f, #1485a48c, #4e8ad4d4);
+    background-size: 400% 400%;
+    animation: fondoAnimado 10s ease infinite;
+}
+
+@keyframes fondoAnimado{
+    0%{ background-position: 0% 50%; }
+    50%{ background-position: 100% 50%; }
+    100%{ background-position: 0% 50%; }
+}
+h1{
+    padding: 40px 0 20px 0;
+    color: rgb(12, 12, 101);
+}
+#contenedor{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap ;
+justify-content: center;
+gap: 20px;
+}
+.card-title{
+    color: rgb(10, 10, 74) !important;
+  
+}
+.card{
+width: 300px;}

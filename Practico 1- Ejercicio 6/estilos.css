@@ -1,0 +1,39 @@
+body{
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(to right, #1f3a42b6, transparent);
+    font-family: sans-serif !important;
+}
+h1{
+    padding: 40px 0 20px 0;
+    text-align: center;
+    color: rgb(14, 11, 11);
+    font-size: 40px;
+    letter-spacing: 24px;
+    font-weight: bold;
+    background: linear-gradient(-45deg, #4c6e78b6, transparent);
+    background-size: 400% 400%;
+    animation: fondoAnimado 10s ease infinite;
+}
+@keyframes fondoAnimado{
+    0%{ background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{ background-position: 0% 50%;}
+}
+.card{
+width: 1000px;
+margin:  30px auto;
+
+}
+
+#contenedor{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-title{
+      color: rgb(14, 11, 11) !important;
+}
