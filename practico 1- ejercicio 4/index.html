@@ -9,7 +9,13 @@
     <title>Document</title>
 </head>
 <body>
-    <!-- INGRESO DE DATOS -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Sistema de Empleados</a>
+            </div>
+        </nav>
+    </header>
         <div class="datos card shadow-lg border-0 rounded-4 p-4 bg-secondary">
 
             <h2 class="text-center mb-4 text-light">
@@ -46,10 +52,17 @@
                     class="form-control form-control-lg">
                 </div>
 
+           
                 <div class="col-md-6">
                     <input type="text"
-                    placeholder="Ingrese sueldo mensual"
-                    id="sueldo"
+                    placeholder="Ingrese cantidad de Horas Trabajadas en el Mes"
+                    id="sueldoxhs"
+                    class="form-control form-control-lg">
+                </div>
+                <div class="col-md-6">
+                    <input type="text"
+                    placeholder="Ingrese el Precio por Hora"
+                    id="precioxhs"
                     class="form-control form-control-lg">
                 </div>
 
@@ -73,5 +86,7 @@
         <hr class="my-5 border-light">
  
         <div id="empleado"></div>
+
+      
     </body>
 </html>
