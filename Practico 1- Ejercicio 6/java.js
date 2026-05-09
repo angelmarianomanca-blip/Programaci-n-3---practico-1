@@ -23,7 +23,7 @@ console.log(año)
         contenedor.innerHTML += `
         <div class="card shadow-lg border-0 rounded-4 p-4 bg-light text-dark" style="width: 400px"; style:"box-content: content-box;"> 
         <h2 class="card-title text-center text-warning fw-bold mb-4">
-            Libro: ${e.Titulo}
+             ${e.Titulo}
  </h2>
  
  <hr>
@@ -41,3 +41,35 @@ console.log(año)
     
     let boton = document.getElementById("boton")
     boton.addEventListener("click", GuardarDatos)
+
+    /* Libros Para agregar
+    Don Quijote de la Mancha
+Autor: Miguel de Cervantes
+Género: Novela / Aventura
+Año: 1605
+
+ Orgullo y prejuicio
+Autor: Jane Austen
+Género: Romance
+Año: 1813
+
+El gran Gatsby
+Autor: F. Scott Fitzgerald
+Género: Ficción / Drama
+Año: 1925
+
+Cien años de soledad
+Autor: Gabriel García Márquez
+Género: Realismo mágico
+Año: 1967
+
+Carrie
+Autor: Stephen King
+Género: Terror
+Año: 1974
+
+El nombre de la rosa
+Autor: Umberto Eco
+Género: Misterio histórico
+Año: 1980
+    */ 

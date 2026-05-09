@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Estiloagenda.css">
+    <script src="javaagenda.js" defer></script>
+    <title>Sistema de Agendas</title>
+</head>
+<body>
+    <header>
+        <h1 class="h1">Agenda de Contactos</h1>
+    </header>
+
+    <main>
+          <div class="card">
+            <h2 class="h2"> Agendar</h2>
+            <form action="">
+
+                <label for="usuario">Usuario:</label>
+                <input type="text" placeholder="Ingresa el Usuario" id="usuario">
+
+                <label for="contraseña">Contraseña:</label>
+                <input type="password" placeholder="Ingresa la Contraseña"  id="contraseña">
+
+                 <label for="fechaCreacion">Fecha de Creación:</label>
+                <input type="date" id="fechaCreacion">
+
+                 <label for="nombreApellido">Nombre y Apellido:</label>
+                <input type="text" placeholder="Ingresa el Nombre y Apellido"  id="nombreApellido">
+
+                 <label for="telefono">Teléfono:</label>
+                <input type="text" placeholder="Ingresa el Teléfono"  id="telefono">
+
+                 <label for="direccion">Direccion:</label>
+                <input type="text" placeholder="Ingresa la Direccion"  id="direccion">
+
+                 <label for="email">Email:</label>
+                <input type="email" placeholder="Ingresa el Email"  id="email">
+
+                <button type="submit" class="boton" id="boton1">Ingresar</button>
+            </form>
+        </div>
+        
+      <div class="cards" id="card">
+<table>
+    <thead>
+        <tr>
+
+            <th>Nombre y Apellido</th>
+            <th>Teléfono</th>
+            <th>Dirección</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody id="tablaCuerpo">
+
+    </tbody>
+</table>
+
+      </div>
+    </main>
+    
+</body>
+</html>
