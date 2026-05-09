@@ -35,6 +35,7 @@ const usuarioRegistrado = {
     contraseña: PaswRegistrada
 };
 UsuarioRegistados.push(usuarioRegistrado);
-console.log(UsuarioRegistados);
+alert("Usuario registrado con éxito");
+
 });
 
